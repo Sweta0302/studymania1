@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources - StudyHub</title>
+  <link rel="stylesheet" href="../src/styles/global.css">
+  <link rel="stylesheet" href="../src/styles/resources.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="StudyHub Logo">
+        StudyHub
+      </a>
+      <nav>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Resources Section -->
+  <section class="resources">
+    <div class="container">
+      <h2>Resources</h2>
+
+      <!-- Search and Filter Bar -->
+      <div class="search-filter-bar">
+        <input type="text" id="search" placeholder="Search resources...">
+        <select id="filter">
+          <option value="all">All Categories</option>
+          <option value="notes">Handwritten Notes</option>
+          <option value="ppt">Presentations</option>
+          <option value="question-papers">Question Papers</option>
+          <option value="assignments">Assignments</option>
+          <option value="projects">Projects</option>
+          <option value="journals">Journals</option>
+        </select>
+      </div>
+
+      <!-- Resource Grid -->
+      <div class="resource-grid">
+        <!-- Handwritten Notes -->
+        <div class="resource-card" data-category="notes">
+          <img src="notes.png" alt="Notes Icon">
+          <h3>Mathematics Notes</h3>
+          <p>Comprehensive notes for Mathematics.</p>
+          <a href="New Doc 01-08-2024 18.58.pdf" download class="btn">Download</a>
+        </div>
+
+        <!-- Presentations -->
+        <div class="resource-card" data-category="ppt">
+          <img src="pptx.png" alt="PPT Icon">
+          <h3>Physics PPT</h3>
+          <p>Well-structured PPT for Physics.</p>
+          <a href="Cream_and_Green_Illustrative_Science_Project_Presentation[1] (1).pptx" download class="btn">Download</a>
+        </div>
+
+        <!-- Question Papers -->
+        <div class="resource-card" data-category="question-papers">
+          <img src="paper.png" alt="Question Paper Icon">
+          <h3>2024 Question Paper</h3>
+          <p>Previous year question paper.</p>
+          <a href="CBSE-Class-12-Question-Paper-Physics-2019-Set-1.pdf" download class="btn">Download</a>
+        </div>
+
+        <!-- Assignments -->
+        <div class="resource-card" data-category="assignments">
+          <img src="assignment.png" alt="Assignment Icon">
+          <h3>Chemistry Assignment</h3>
+          <p>Detailed assignment on Organic Chemistry.</p>
+          <a href="Kaagaz_20250311_203322624835.pdf" download class="btn">Download</a>
+        </div>
+
+        <!-- Projects -->
+        <div class="resource-card" data-category="projects">
+          <img src="project-management.png" alt="Project Icon">
+          <h3>Computer Science Project</h3>
+          <p>Project on Machine Learning.</p>
+          <a href="Documents\CUTM-2K23-1ST SEMESTER\ELECTRONIC DEVICES AND SYSTEM.pdf" download class="btn">Download</a>
+        </div>
+
+        <!-- Journals -->
+        <div class="resource-card" data-category="journals">
+          <img src="journal.png" alt="Journal Icon">
+          <h3>Research Journal</h3>
+          <p>Journal on Renewable Energy.</p>
+          <a href="Aditya.pdf" download class="btn">Download</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 StudyHub. All rights reserved.</p>
+      <nav>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JavaScript for Search and Filter -->
+  <script>
+    document.getElementById('search').addEventListener('input', function () {
+      const searchQuery = this.value.toLowerCase();
+      filterResources();
+    });
+
+    document.getElementById('filter').addEventListener('change', function () {
+      filterResources();
+    });
+
+    function filterResources() {
+      const searchQuery = document.getElementById('search').value.toLowerCase();
+      const filterValue = document.getElementById('filter').value;
+
+      document.querySelectorAll('.resource-card').forEach(card => {
+        const category = card.getAttribute('data-category');
+        const title = card.querySelector('h3').textContent.toLowerCase();
+
+        const matchesSearch = title.includes(searchQuery);
+        const matchesFilter = filterValue === 'all' || category === filterValue;
+
+        if (matchesSearch && matchesFilter) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

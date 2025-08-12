@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub - Home</title>
+  <link rel="stylesheet" href="../src/styles/global.css">
+  <link rel="stylesheet" href="../src/styles/home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div class="loader" id="loader">
+    <div class="spinner"></div>
+    <p>Loading StudyHub...</p>
+  </div>
+
+  <!-- Header -->
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="logo.png" alt="StudyHub Logo">
+      StudyHub
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="resources.html">Resources</a>
+      <a href="upload.html">Upload</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="premium.html">Premium</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Signup</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Welcome to StudyHub</h1>
+      <p>Your one-stop destination for study resources.</p>
+      <a href="categories.html" class="btn">Explore Resources</a>
+    </div>
+  </section>
+
+  <!-- Featured Resources Section -->
+  <section class="featured-resources">
+    <div class="container">
+      <h2>Featured Resources</h2>
+      <div class="resource-grid">
+        <div class="resource-card">
+          <img src="notes.png" alt="Notes Icon">
+          <h3>Handwritten Notes</h3>
+          <p>High-quality notes for various subjects.</p>
+          <a href="resources.html?category=notes" class="btn">View Notes</a>
+        </div>
+        <div class="resource-card">
+          <img src="pptx.png" alt="PPT Icon">
+          <h3>Presentations</h3>
+          <p>Download well-structured PPTs.</p>
+          <a href="resources.html?category=ppt" class="btn">View PPTs</a>
+        </div>
+        <div class="resource-card">
+          <img src="paper.png" alt="Question Paper Icon">
+          <h3>Question Papers</h3>
+          <p>Access previous year question papers.</p>
+          <a href="resources.html?category=question-papers" class="btn">View Papers</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>What Our Users Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"StudyHub helped me ace my exams with their amazing notes!"</p>
+          <span>- John Doe</span>
+        </div>
+        <div class="testimonial-card">
+          <p>"The question papers were a lifesaver. Highly recommended!"</p>
+          <span>- Jane Smith</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2025 StudyHub. All rights reserved.</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="categories.html">Categories</a>
+      <a href="resources.html">Resources</a>
+      <a href="upload.html">Upload</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="premium.html">Premium</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Signup</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+  <!-- JavaScript for Loading Animation -->
+  <script>
+    // Simulate a session-based loading animation
+    const loader = document.getElementById('loader');
+
+    // Hide loader after 3 seconds (simulate session-based loading)
+    setTimeout(() => {
+      loader.style.display = 'none';
+    }, 3000);
+  </script>
+
+  <script src="../src/scripts/home.js"></script>
+</body>
+</html>

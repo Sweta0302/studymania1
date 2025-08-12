@@ -1,0 +1,16 @@
+/* Resource Detail Section */
+.resource-detail {
+    padding: 50px 0;
+  }
+  
+  .resource-detail h2 {
+    margin-bottom: 20px;
+  }
+  
+  .resource-detail p {
+    margin-bottom: 15px;
+  }
+  
+  .resource-detail .btn {
+    display: inline-block;
+  }
